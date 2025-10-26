@@ -151,6 +151,11 @@
             android:name=".ui.AboutActivity"
             android:exported="false" />
 
+        <activity
+            android:name=".ui.BillingActivity"
+            android:exported="false"
+            android:theme="@style/AppThemeDayNight" />
+
         <service
             android:name=".service.V2RayVpnService"
             android:enabled="true"

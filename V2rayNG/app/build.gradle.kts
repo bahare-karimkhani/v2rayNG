@@ -188,4 +188,7 @@ dependencies {
     testImplementation(libs.org.mockito.mockito.inline)
     testImplementation(libs.mockito.kotlin)
     coreLibraryDesugaring(libs.desugar.jdk.libs)
+
+    // Play Store specific dependencies
+    playstoreImplementation(libs.billing.ktx)
 }
