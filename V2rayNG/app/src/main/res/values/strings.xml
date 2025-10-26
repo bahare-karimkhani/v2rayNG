@@ -240,6 +240,7 @@
 
     <string name="title_pref_promotion">Promotion</string>
     <string name="summary_pref_promotion">Promotion,click for details(Donation can be removed)</string>
+    <string name="billing_not_available">Billing not available in this build</string>
 
     <string name="title_pref_auto_update_subscription">Automatic update subscriptions</string>
     <string name="summary_pref_auto_update_subscription">Update your subscriptions automatically at set intervals in the background. Depending on the device, this feature may not always work</string>
@@ -396,5 +397,12 @@
         <item>Least Load</item>
     </string-array>
     <string name="pre_resolving_domain">Pre-resolving domain…</string>
+
+    <!-- Billing -->
+    <string name="title_billing">Billing</string>
+    <string name="billing_offer_monthly_label">VPN abo monthly extending: 7 Euro/month</string>
+    <string name="billing_offer_yearly_label">VPN abo yearly contract: 5 Euro/month</string>
+    <string name="billing_offer_monthly_button">Choose monthly</string>
+    <string name="billing_offer_yearly_button">Choose yearly</string>
 
 </resources>
